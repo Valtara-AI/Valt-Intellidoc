@@ -36,11 +36,11 @@ export default function RootLayout({
           {children}
           <Toaster />
 
-          {/* LeadConnector chat widget (loads after interactive) */}
+          {/* Valt, Valtara's chat assistant (replaces the GHL widget, terminated Dec 2026) */}
           <Script
-            src="https://widgets.leadconnectorhq.com/loader.js"
-            data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
-            data-widget-id="67ff121f119caa7e6578236b"
+            id="valt-assistant"
+            src="https://valtara.ai/assistant/valt.js"
+            data-site="intellidoc"
             strategy="afterInteractive"
           />
         </ThemeProvider>
