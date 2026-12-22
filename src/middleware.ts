@@ -60,7 +60,7 @@ export async function middleware(request: NextRequest) {
     // CSP for enhanced security
     response.headers.set(
       'Content-Security-Policy',
-      "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://valtara.ai; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src 'self' https://cal.com https://app.cal.com;"
+      "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://valtara.ai; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data: https://valtara.ai; connect-src 'self' https:; frame-src 'self' https://cal.com https://app.cal.com;"
     )
 
     return response
